@@ -1,0 +1,1 @@
+﻿trial_or_bench_id,timestamp_with_timezone,position,event,chamber_temperature_C,reference_temperature_C,chamber_RH_pct,reference_RH_pct,heater_requested,relay_observed,buzzer_observed,fan_observed,lid_state,water_tray_note,manual_turn_observed,observer,notes
