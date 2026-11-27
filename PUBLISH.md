@@ -25,7 +25,7 @@
 - `data/test-log-template.csv` — blank timestamped bench/trial event log. Missing values are not zero.
 - `data/trial-summary-template.csv` — separate counts and dates, no assumed fertility or hatch outcome.
 - `data/component-register.csv` — documented roles with blank verified model, quantity and price columns.
-- `media/` — the unchanged five photographs, two CAD screenshots, original MP4 and a provenance record. Display copies in the homepage are resized/encoded, but the downloadable originals in this folder are unchanged.
+- `media/` — the unchanged three photographs, two CAD screenshots, original MP4 and a provenance record. Display copies in the homepage are resized/encoded, but the downloadable originals in this folder are unchanged.
 
 ## For the next update
 

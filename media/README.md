@@ -1,6 +1,6 @@
 # Media provenance
 
-The first three views come from the earlier repository and starter archive. Figures 04–07 and the demonstration video were supplied by Team No. 12 for this revision. The JPEG bytes below match the source files. Resized display copies are embedded in the website. The fabrication photograph in the starter ZIP shows the same workshop scene as Figure 02 and is not included as an additional unique view.
+Figure 01 comes from the earlier starter archive. Figures 04–07 and the demonstration video were supplied by Team No. 12 for this revision. The two earlier workshop photographs (Figures 02–03) have been removed from this copy. The JPEG bytes below match the source files. Resized display copies are embedded in the website.
 
 ## Figure 01 — The raised tray
 
@@ -9,23 +9,6 @@ The first three views come from the earlier repository and starter archive. Figu
 - Source entry: `Smart_Egg_Incubator_GitHub_Starter/assets/images/assembly/egg_tray_internal_structure.jpeg`
 - SHA-256: `b64428a40529bb1f600efdc852c3c985d1f7d9abc7533933468f7df9c54eb78e`
 - The white support holds the tray above the chamber floor. The photograph shows the arrangement, not a loaded trial or a measured clearance.
-
-## Figure 02 — Closing up the enclosure
-
-- [Original in this package](enclosure-assembly.jpeg)
-- [Team source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.37.07%20PM.jpeg)
-- Source entry: `image/WhatsApp Image 2026-11-17 at 4.37.07 PM.jpeg`
-- SHA-256: `784e27eb0546dc4f8437d3f5326155af7dcc64ae3213fd41d98a350be0a73d2f`
-- The team holds the enclosure panels in position during assembly. Panel thickness and fastening details are not measurable from this view.
-
-## Figure 03 — The workshop build
-
-- [Original in this package](workshop-view.jpeg)
-- [Team source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.38.21%20PM.jpeg)
-- Source entry: `image/WhatsApp Image 2026-11-17 at 4.38.21 PM.jpeg`
-- SHA-256: `e8fc1d3133b5e2d1798cd1cd713271c32a8129a9be77f6e0efaf7c7fdd688193`
-- A wider view of the same workshop activity. It is a second photograph, not evidence of a separate test or a completed installation.
-
 
 ## Fig. 04 · Incubator assembly
 

@@ -4,7 +4,7 @@
 
 1. **Frame the problem** — *Team record*. Separate the task of watching the chamber from the task of turning eggs. Choose temperature as the automatic control variable.
 
-2. **Assemble the shell** — *Photographed*. Two workshop views show the team holding the box panels together. They document fabrication, not a completed powered installation.
+2. **Assemble the shell** — *Team record*. The team assembled the box panels on the workshop floor. This stage documents fabrication, not a completed powered installation.
 
 3. **Raise the tray** — *Photographed*. In the interior view, the green tray sits on a white support with a lower space beneath it. The image does not show component mounting or wiring.
 

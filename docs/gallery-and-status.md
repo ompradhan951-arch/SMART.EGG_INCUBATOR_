@@ -3,10 +3,8 @@
 [Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 - **Fig. 01 — The raised tray.** The white support holds the tray above the chamber floor. The photograph shows the arrangement, not a loaded trial or a measured clearance. [Original source](https://github.com/saisinare0099-abs/Smart-Egg-Incubator/blob/ba63c207a07839c61920969988b49e710a055440/Smart_Egg_Incubator_GitHub_Starter%20%284%29.zip).
-- **Fig. 02 — Closing up the enclosure.** The team holds the enclosure panels in position during assembly. Panel thickness and fastening details are not measurable from this view. [Original source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.37.07%20PM.jpeg).
-- **Fig. 03 — The workshop build.** A wider view of the same workshop activity. It is a second photograph, not evidence of a separate test or a completed installation. [Original source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.38.21%20PM.jpeg).
 
-The three earlier build views are retained. Team-supplied additions are two SOLIDWORKS screenshots, two integration photographs and the original MP4. Earlier close-up component-label photographs are distinct from these workshop views; those label details still come from the team’s text.
+Of the three earlier build views, only the interior view (Fig. 01) is kept in this copy; the two workshop photographs (Figs. 02–03) were removed. Team-supplied additions are two SOLIDWORKS screenshots, two integration photographs and the original MP4. Earlier close-up component-label photographs are not included; those label details still come from the team’s text.
 
 **Team No. 12 · Sanjivani University · 2026–2027.** Sainath Sinare, Sanket Gunjal, Tejas Wakchaure, Om Pradhan. Project guide: Dr. Kiran Wakchaure. No individual technical roles have been attributed without confirmation.
 
@@ -23,14 +21,6 @@ The three earlier build views are retained. Team-supplied additions are two SOLI
 ![Open front of the chamber: a green egg tray rests on a white shelf, with a clear space beneath it.](../media/tray-and-support.jpeg)
 
 *Fig. 01 — The raised tray.*
-
-![Two team members holding the sides of the box enclosure together on the workshop floor.](../media/enclosure-assembly.jpeg)
-
-*Fig. 02 — Closing up the enclosure.*
-
-![A wider workshop view shows team members working on the same enclosure.](../media/workshop-view.jpeg)
-
-*Fig. 03 — The workshop build.*
 
 ### New CAD and integration evidence
 

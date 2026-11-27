@@ -31,7 +31,7 @@ Team No. 12 at Sanjivani University built a chamber for chicken eggs around an A
 
 1. **Frame the problem** — *Team record*. Separate the task of watching the chamber from the task of turning eggs. Choose temperature as the automatic control variable.
 
-2. **Assemble the shell** — *Photographed*. Two workshop views show the team holding the box panels together. They document fabrication, not a completed powered installation.
+2. **Assemble the shell** — *Team record*. The team assembled the box panels on the workshop floor. This stage documents fabrication, not a completed powered installation.
 
 3. **Raise the tray** — *Photographed*. In the interior view, the green tray sits on a white support with a lower space beneath it. The image does not show component mounting or wiring.
 
@@ -119,8 +119,6 @@ These are review items for the team and project guide, not an electrical-safety 
 ## Photo record, team and remaining work
 
 - **Fig. 01 — The raised tray.** The white support holds the tray above the chamber floor. The photograph shows the arrangement, not a loaded trial or a measured clearance. [Original source](https://github.com/saisinare0099-abs/Smart-Egg-Incubator/blob/ba63c207a07839c61920969988b49e710a055440/Smart_Egg_Incubator_GitHub_Starter%20%284%29.zip).
-- **Fig. 02 — Closing up the enclosure.** The team holds the enclosure panels in position during assembly. Panel thickness and fastening details are not measurable from this view. [Original source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.37.07%20PM.jpeg).
-- **Fig. 03 — The workshop build.** A wider view of the same workshop activity. It is a second photograph, not evidence of a separate test or a completed installation. [Original source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.38.21%20PM.jpeg).
 
 - **Fig. 04 — Incubator assembly.** The green tray sits above the lower compartment in the assembly view. Two parts are shown on the roof; the screenshot gives no dimensions or wiring details.
 - **Fig. 05 — Axial fan model.** A separate part view shows a square mounting flange, four corner holes and the fan blades. “120 mm” is in the CAD filename; this is not a measured size or a rating of the installed fan.
@@ -146,13 +144,12 @@ The journal page has a colour-theme picker in the header. **Aurora** (night glow
 ## References and provenance
 
 1. [Team No. 12 · published journal at the reviewed revision](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/index.html). Source for the trial update, team, hardware descriptions and control settings.
-2. [Team No. 12 · original workshop views](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/tree/cce6dda815113cf9246d0b509d19918872461aff/image). Two photographs in the target repository.
-3. [Team No. 12 · starter archive](https://github.com/saisinare0099-abs/Smart-Egg-Incubator/blob/ba63c207a07839c61920969988b49e710a055440/Smart_Egg_Incubator_GitHub_Starter%20%284%29.zip). Source of the interior photograph and earlier enclosure notes.
-4. [ClayBreeze · engineering journal](https://tanmay-np.github.io/Claybreeze-Sustainable-Air-Cooling/). Reference for the website structure, not evidence for this incubator.
-5. [University of Missouri Extension · Incubation of Poultry](https://extension.missouri.edu/publications/g8353). Turning-phase guidance; not a performance result.
-6. [Mississippi State University Extension · Important incubation factors](https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors). Turning and final-phase guidance.
-7. [Adafruit · DHT sensor library](https://github.com/adafruit/DHT-sensor-library). Sensor software reference; the deployed version has not been supplied.
-8. [Bill Perry · hd44780 library](https://github.com/duinoWitchery/hd44780). LCD library referenced in the existing project journal.
+2. [Team No. 12 · starter archive](https://github.com/saisinare0099-abs/Smart-Egg-Incubator/blob/ba63c207a07839c61920969988b49e710a055440/Smart_Egg_Incubator_GitHub_Starter%20%284%29.zip). Source of the interior photograph and earlier enclosure notes.
+3. [ClayBreeze · engineering journal](https://tanmay-np.github.io/Claybreeze-Sustainable-Air-Cooling/). Reference for the website structure, not evidence for this incubator.
+4. [University of Missouri Extension · Incubation of Poultry](https://extension.missouri.edu/publications/g8353). Turning-phase guidance; not a performance result.
+5. [Mississippi State University Extension · Important incubation factors](https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors). Turning and final-phase guidance.
+6. [Adafruit · DHT sensor library](https://github.com/adafruit/DHT-sensor-library). Sensor software reference; the deployed version has not been supplied.
+7. [Bill Perry · hd44780 library](https://github.com/duinoWitchery/hd44780). LCD library referenced in the existing project journal.
 
 **Reviewed revisions:** target `cce6dda81511`; linked starter archive `ba63c207a078`; ClayBreeze structure reference `ee9c5c20ae6e`. ClayBreeze’s code, CAD, photographs and cooler-specific claims have not been used as incubator evidence.
 
