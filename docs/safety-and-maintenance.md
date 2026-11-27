@@ -1,6 +1,6 @@
 # Safety and maintenance
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 - **Heat and enclosure.** The interior photograph shows corrugated board. It does not establish a safe heater clearance. Have a qualified supervisor review non-combustible mounting and shielding before powered trials.
 - **Electrical and moisture separation.** Document the supply label, load path, fusing, insulation and strain relief. Keep water away from live parts; isolate power before refilling, cleaning or adjusting the build.

@@ -1,7 +1,7 @@
 # Publish the Smart Egg Incubator documentation
 
-**Target repository:** [saisinare0099-abs/SMART.EGG_INCUBATOR_](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_)  
-**Project URL:** https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/
+**Target repository:** [ompradhan951-arch/SMART.EGG_INCUBATOR_](https://github.com/ompradhan951-arch/SMART.EGG_INCUBATOR_) · original: [saisinare0099-abs/SMART.EGG_INCUBATOR_](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_)  
+**Project URL:** https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/
 
 ## फक्त website बदलायची असल्यास
 

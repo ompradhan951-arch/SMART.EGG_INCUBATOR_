@@ -1,6 +1,6 @@
 # Electronics and control logic
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 The signal map is D2 for DHT22 data, D9 for the assumed active-LOW relay, D10 for the buzzer, and SDA/SCL for the I²C LCD. Check the actual board pinout and module polarity. The reported logic uses a nominal two-second loop delay; the browser lab instead responds immediately to input.
 

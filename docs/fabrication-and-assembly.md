@@ -1,6 +1,6 @@
 # Engineering journey
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 1. **Frame the problem** — *Team record*. Separate the task of watching the chamber from the task of turning eggs. Choose temperature as the automatic control variable.
 

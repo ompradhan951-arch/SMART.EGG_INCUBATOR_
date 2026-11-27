@@ -1,6 +1,6 @@
 # Photo record, team and remaining work
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 - **Fig. 01 — The raised tray.** The white support holds the tray above the chamber floor. The photograph shows the arrangement, not a loaded trial or a measured clearance. [Original source](https://github.com/saisinare0099-abs/Smart-Egg-Incubator/blob/ba63c207a07839c61920969988b49e710a055440/Smart_Egg_Incubator_GitHub_Starter%20%284%29.zip).
 - **Fig. 02 — Closing up the enclosure.** The team holds the enclosure panels in position during assembly. Panel thickness and fastening details are not measurable from this view. [Original source](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/image/WhatsApp%20Image%202026-11-17%20at%204.37.07%20PM.jpeg).

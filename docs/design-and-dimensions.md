@@ -1,6 +1,6 @@
 # Mechanical design and dimensions
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 | Item | Available record | Drawing or measurement needed |
 | --- | --- | --- |

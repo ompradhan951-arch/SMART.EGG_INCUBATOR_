@@ -1,6 +1,6 @@
 # Working principle
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 01. **Read.** The DHT22 supplies temperature and relative humidity to the Nano on D2.
 02. **Decide.** Two temperature thresholds switch the heater request; between them the Nano remembers the last state.

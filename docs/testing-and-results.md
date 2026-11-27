@@ -1,6 +1,6 @@
 # Testing plan and available results
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 The tray capacity is reported as 20 eggs. The last trial update listed six eggs and two days elapsed; it did not include a start date, temperature log or hatch outcome. Those are historical updates, not a live counter.
 

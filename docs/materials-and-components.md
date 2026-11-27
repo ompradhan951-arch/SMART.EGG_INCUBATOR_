@@ -1,6 +1,6 @@
 # Materials and component register
 
-[Engineering record](README.md) · [Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/)
+[Engineering record](README.md) · [Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/)
 
 This is a record of component roles, not a purchase specification or wiring guide. Quantities and costs are intentionally left open until the team can check them.
 

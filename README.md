@@ -2,7 +2,7 @@
 
 **Engineering journal · Team No. 12 · Sanjivani University · 2026–2027**
 
-[Project website](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/) · [Repository](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_)
+[Project website](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/) · [Repository](https://github.com/ompradhan951-arch/SMART.EGG_INCUBATOR_) · Original: [saisinare0099-abs/SMART.EGG_INCUBATOR_](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_)
 
 ## Project overview
 
@@ -50,7 +50,7 @@ These are build stages, not dated milestones. The available photographs establis
 | Air and heat path | Circulation fan reported; a separate fan CAD view is available. Its installed position and the sensor and heater locations are not dimensioned. | Mark their actual positions and airflow direction on a drawing; record guarded clearances. |
 | Fabrication record | Assembly and axial-fan screenshots are available. No dimensioned drawing or downloadable CAD model is included in this journal. | Add an annotated drawing with units, material, wall thickness and revision; include CAD or a neutral export if available. |
 
-[View the supplied SOLIDWORKS assembly and axial-fan screenshots](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/#design). The screenshots document model appearance; they do not verify installed dimensions or fan performance.
+[View the supplied SOLIDWORKS assembly and axial-fan screenshots](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/#design). The screenshots document model appearance; they do not verify installed dimensions or fan performance.
 
 The website’s rotatable and exploded view is an explanatory cutaway of three groups: enclosure, support and tray. It uses no as-built CAD data. The lid and near walls are omitted for visibility. No heater position, cable routing, egg count or fabrication dimensions can be inferred from it.
 
@@ -88,7 +88,7 @@ The old journal describes a reconstructed reference sketch. Its invalid-reading 
 
 ## Demonstration Video
 
-[Watch the original 4.7-second workshop clip](https://saisinare0099-abs.github.io/SMART.EGG_INCUBATOR_/#demonstration). The opening frame shows 49.3 °C, 21% RH and “Heat:OFF” on the LCD. The camera then pans to the wired breadboard and lit indicators.
+[Watch the original 4.7-second workshop clip](https://ompradhan951-arch.github.io/SMART.EGG_INCUBATOR_/#demonstration). The opening frame shows 49.3 °C, 21% RH and “Heat:OFF” on the LCD. The camera then pans to the wired breadboard and lit indicators.
 
 These are display values from a bench demonstration, not a calibrated measurement at egg level, an incubation setpoint or a hatch result.
 
