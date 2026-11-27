@@ -139,6 +139,10 @@ The three earlier build views are retained. Team-supplied additions are two SOLI
 - [ ] **Measurements and outcome.** Dated temperature/RH readings with position and reference instrument, relay observations, turning log, trial start/end dates, eggs set and actual hatch counts.
 - [ ] **Final build evidence.** The integration photos and short LCD demonstration are now available. Add a guarded final-installation view and the supervisor’s heat/electrical protection review.
 
+## Website interface
+
+The journal page has a colour-theme picker in the header. **Aurora** (night glow) and **Hatchery** (warm eggshell) are new palettes; **Midnight** and **Daylight** keep the original dark and light colours. A first visit follows the device's light/dark setting, and a chosen theme is remembered in that browser. The refresh changes presentation only: the text, photographs, video, downloads, assembly explorer and control-logic lab are unchanged, every palette keeps WCAG AA text contrast, and printing still produces the light, paper-friendly layout.
+
 ## References and provenance
 
 1. [Team No. 12 · published journal at the reviewed revision](https://github.com/saisinare0099-abs/SMART.EGG_INCUBATOR_/blob/cce6dda815113cf9246d0b509d19918872461aff/index.html). Source for the trial update, team, hardware descriptions and control settings.
