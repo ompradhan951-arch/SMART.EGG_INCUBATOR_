@@ -139,7 +139,17 @@ The three earlier build views are retained. Team-supplied additions are two SOLI
 
 ## Website interface
 
-The journal page has a colour-theme picker in the header. **Aurora** (night glow) and **Hatchery** (warm eggshell) are new palettes; **Midnight** and **Daylight** keep the original dark and light colours. A first visit follows the device's light/dark setting, and a chosen theme is remembered in that browser. The refresh changes presentation only: the text, photographs, video, downloads, assembly explorer and control-logic lab are unchanged, every palette keeps WCAG AA text contrast, and printing still produces the light, paper-friendly layout.
+The journal is an interactive single-page site with eight views (Home, How it works, Simulator, 3D & CAD, Build story, Gallery, Testing & safety, Team & files), reached from the sidebar on desktop, the bottom tab bar on phones or the keys 1–8. Older links such as `#design` and `#demonstration` still open the matching view.
+
+- **Control simulator.** An illustrative two-node thermal model (heater element and chamber air) runs the published logic: a reading every 2 s, heater ON at or below 36.5 °C, OFF at or above 37.5 °C, the buzzer requested at the upper threshold and heater OFF on an invalid reading. Visitors can drag the threshold lines, change room temperature, heater power, egg load and fan state, open the lid or inject a sensor fault. The model's parameters are assumptions, not measurements of this incubator.
+- **System diagram and component register.** Clicking a block shows its documented basis and what still needs verifying; the register is searchable.
+- **Hysteresis explorer, 3D cutaway, build stepper with the demonstration video and a gallery lightbox.**
+- **Testing & safety.** Saved checklists and a trial tracker with a turning log (kept only in the visitor's browser, with CSV export). It uses Mississippi State University Extension guidance: about 21 days for chicken eggs, turning at least 4–6 times daily and no turning after day 18.
+- Four colour themes (Aurora, Hatchery, Midnight, Daylight). The page remains a single self-contained file and still prints as a complete journal.
+
+## Project poster
+
+[`poster/smart-egg-incubator-poster.pdf`](poster/smart-egg-incubator-poster.pdf) is a print-ready A1 portrait poster with a QR code to the website. It summarises the problem, system, simulated controller response, two-threshold logic, build, status, safety and next steps. A [PNG copy](poster/smart-egg-incubator-poster.png) and a web preview sit beside it; [`poster/poster-source.html`](poster/poster-source.html) is the editable source (open it in Chrome and print to PDF with margins set to none). The controller-response chart is model output, labelled as such, not measured data.
 
 ## References and provenance
 

@@ -26,6 +26,7 @@
 - `data/trial-summary-template.csv` — separate counts and dates, no assumed fertility or hatch outcome.
 - `data/component-register.csv` — documented roles with blank verified model, quantity and price columns.
 - `media/` — the unchanged three photographs, two CAD screenshots, original MP4 and a provenance record. Display copies in the homepage are resized/encoded, but the downloadable originals in this folder are unchanged.
+- `poster/` — A1 project poster: print-ready PDF, PNG, web preview and editable HTML source. The website's poster dialog and downloads link to these files.
 
 ## For the next update
 
